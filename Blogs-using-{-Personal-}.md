@@ -4,3 +4,4 @@ Append the list with your blog:
 * [{ Thoughtspire }](http://defunkt1721.github.io)
 * [{ Mati Bot }](http://www.matibot.com)
 * [{ Fernando de Lucca Siqueira }](http://fernandolkf.github.io/)
+* [{ Aron Bordin }](http://aron-bordin.github.io/)
