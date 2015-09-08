@@ -5,3 +5,4 @@ Append the list with your blog:
 * [{ Mati Bot }](http://www.matibot.com)
 * [{ Fernando de Lucca Siqueira }](http://fernandolkf.github.io/)
 * [{ Aron Bordin }](http://aron-bordin.github.io/)
+* [{ Yunseok JANG }](http://yunseokjang.github.io/)
