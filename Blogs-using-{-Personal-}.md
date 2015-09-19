@@ -7,4 +7,4 @@ Append the list with your blog:
 * [{ Aron Bordin }](http://aron-bordin.github.io/)
 * [{ Yunseok JANG }](http://yunseokjang.github.io/)
 * [{ Jorge Arias }](http://www.jorgearias.cl/)
-* [{ Prashant Solanki }](https://prashantsolanki.github.io/)
+* [{ Prashant Solanki }](https://prashantsolanki3.github.io/)
