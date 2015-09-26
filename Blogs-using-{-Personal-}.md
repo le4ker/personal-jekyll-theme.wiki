@@ -9,3 +9,4 @@ Append the list with your blog:
 * [{ Jorge Arias }](http://www.jorgearias.cl/)
 * [{ Prashant Solanki }](https://prashantsolanki3.github.io/)
 * [{Racquel Ivy Awuor}] (https://ivyracquel.github.io/)
+* [{ Bhargav Achary }](http://bhargavachary.in)
