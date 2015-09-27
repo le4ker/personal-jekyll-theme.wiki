@@ -10,3 +10,4 @@ Append the list with your blog:
 * [{ Prashant Solanki }](https://prashantsolanki3.github.io/)
 * [{Racquel Ivy Awuor}] (https://ivyracquel.github.io/)
 * [{ Bhargav Achary }](http://bhargavachary.in)
+* [{ Alex Liberzon }](http://alexlib.github.io)
