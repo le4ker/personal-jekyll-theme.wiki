@@ -8,9 +8,9 @@ Let myrepo.github.io be your old fork of personal, and personal-jekyll-theme the
                    |myrepo.github.io
                    |personal-jekyll-theme
 
-Copy the scripts/integrate-personal into myrepo.github.io, if it doesn't exist and make sure that you also the scripts directory exists.
+Copy the scripts/integrate-personal into myrepo.github.io, if it doesn't exist and make sure that the scripts directory also exists.
 
-Open a terminal, navigate to myrepo.github.io directory and execute
+Open a terminal, navigate to myrepo.github.io directory and execute:
 
 ````
 ./scripts/integrate-personal "../personal-jekyll-theme"
@@ -21,7 +21,7 @@ The script will delete all the theme resources in the myrepo.github.io and repla
 Note that the script doesn't touch the myrepo.github.io/_config.yml, because it contain's user's data (the site's configuration).
 But at in the meantime, there might be additions to the personal-jekyll-theme site config, so make sure to check the diff of the two config files and manually migrate any new changes (newly added variables or removed variables).
 
-A way to see the diff is
+A way to see the diff is:
 
 ````
 cd myrepo.github.io
