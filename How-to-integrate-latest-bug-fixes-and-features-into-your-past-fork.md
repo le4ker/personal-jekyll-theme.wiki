@@ -4,9 +4,11 @@ As a result you will probably want to integrate the latest releases into your we
 
 Let myrepo.github.io be your old fork of personal, and personal-jekyll-theme the most recent state of the origin branch and their filesystem layout is
 
+````
 /Users/user/dev/git/
                    |myrepo.github.io
                    |personal-jekyll-theme
+````
 
 Copy the scripts/integrate-personal into myrepo.github.io, if it doesn't exist and make sure that the scripts directory also exists.
 
