@@ -31,7 +31,7 @@ cd myrepo.github.io
 diff _config.yml ../personal-jekyll-theme/_config.yml
 ````
 
-In case something goes wrong, don't worry, ou can always git hard reset to your myrepo.githu.io HEAD!
+In case something goes wrong, don't worry, ou can always git hard reset to your myrepo.githu.io head 😄
 
 ````
 cd myrepo.githu.io
