@@ -12,3 +12,4 @@ Append the list with your blog:
 * [{ Racquel Ivy Awuor }] (https://ivyracquel.github.io/)
 * [{ Bhargav Achary }](http://bhargavachary.in)
 * [{ Alex Liberzon }](http://alexlib.github.io)
+* [{ Will Weaver }](http://funkymonkeymonk.github.io)
