@@ -10,7 +10,7 @@ Let myrepo.github.io be your old fork of { Personal }, personal-jekyll-theme the
                    |personal-jekyll-theme
 ````
 
-Copy the personal-Jekyll-theme/scripts/integrate-personal into myrepo.github.io/scripts.
+Copy the personal-jekyll-theme/scripts/integrate-personal into myrepo.github.io/scripts.
 If myrepo.github.io/scripts doesn't exist, create it.
 
 Open a terminal, navigate to myrepo.github.io directory and execute:
