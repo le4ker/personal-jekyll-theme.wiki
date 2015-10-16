@@ -13,3 +13,4 @@ Append the list with your blog:
 * [{ Bhargav Achary }](http://bhargavachary.in)
 * [{ Alex Liberzon }](http://alexlib.github.io)
 * [{ Will Weaver }](http://funkymonkeymonk.github.io)
+* [{ Miguel Asencio }](http://maasencioh.github.io)
