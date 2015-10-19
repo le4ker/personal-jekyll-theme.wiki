@@ -14,3 +14,4 @@ Append the list with your blog:
 * [{ Alex Liberzon }](http://alexlib.github.io)
 * [{ Will Weaver }](http://funkymonkeymonk.github.io)
 * [{ Miguel Asencio }](http://maasencioh.github.io)
+* [{ Daniel Wisky }](http://danielwisky.github.io)
