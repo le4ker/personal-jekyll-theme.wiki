@@ -15,3 +15,4 @@ Append the list with your blog:
 * [{ Will Weaver }](http://funkymonkeymonk.github.io)
 * [{ Miguel Asencio }](http://maasencioh.github.io)
 * [{ Daniel Wisky }](http://danielwisky.github.io)
+* [{ Vincent Storme}] (http://vincentstorme.com/)
