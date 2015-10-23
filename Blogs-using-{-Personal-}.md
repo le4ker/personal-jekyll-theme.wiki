@@ -16,3 +16,4 @@ Append the list with your blog:
 * [{ Miguel Asencio }](http://maasencioh.github.io)
 * [{ Daniel Wisky }](http://danielwisky.github.io)
 * [{ Vincent Storme}] (http://vincentstorme.com/)
+* [{ Flo Of Contact }] (http://floofcontact.com/)
