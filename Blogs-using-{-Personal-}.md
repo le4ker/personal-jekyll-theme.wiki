@@ -18,3 +18,4 @@ Append the list with your blog:
 * [{ Vincent Storme}] (http://vincentstorme.com/)
 * [{ Flo Of Contact }] (http://floofcontact.com/)
 * [{ Japorized }] (http://japorized.github.io)
+* [{ Federico Di Domenicantonio }] (http://fededido.github.io)
