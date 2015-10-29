@@ -3,6 +3,7 @@ Append the list with your blog:
 * [{ Personal }](http://panossakkos.github.io/personal-jekyll-theme/)
 * [{ Panos Sakkos }](http://panossakkos.github.io)
 * [{ Thoughtspire }](http://defunkt1721.github.io)
+* [{ JieYing Peng }] (https://lala010addict.github.io)
 * [{ Mati Bot }](http://www.matibot.com)
 * [{ Fernando de Lucca Siqueira }](http://fernandolkf.github.io/)
 * [{ Aron Bordin }](http://aron-bordin.github.io/)
