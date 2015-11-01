@@ -20,3 +20,4 @@ Append the list with your blog:
 * [{ Japorized }] (http://japorized.github.io)
 * [{ Federico Di Domenicantonio }] (http://fededido.github.io)
 * [{ JieYing Peng }] (https://lala010addict.github.io)
+* [{ José Zama }] (http://jose-zama.github.io/)
