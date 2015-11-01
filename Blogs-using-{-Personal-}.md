@@ -21,3 +21,4 @@ Append the list with your blog:
 * [{ Federico Di Domenicantonio }] (http://fededido.github.io)
 * [{ JieYing Peng }] (https://lala010addict.github.io)
 * [{ José Zama }] (http://jose-zama.github.io/)
+* [{ Chipset }] (http://chipset95.github.io)
