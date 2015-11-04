@@ -22,3 +22,4 @@ Append the list with your blog:
 * [{ JieYing Peng }] (https://lala010addict.github.io)
 * [{ José Zama }] (http://jose-zama.github.io/)
 * [{ Chipset }] (http://chipset95.github.io)
+* [{ Woosley Xu }](http://woosley.github.io)
