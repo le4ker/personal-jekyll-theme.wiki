@@ -23,3 +23,4 @@ Append the list with your blog:
 * [{ José Zama }] (http://jose-zama.github.io/)
 * [{ Chipset }] (http://chipset95.github.io)
 * [{ Woosley Xu }](http://woosley.github.io)
+* [{ Superbool }](http://superbool.github.io/blog)
