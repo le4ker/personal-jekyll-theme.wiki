@@ -25,3 +25,4 @@ Append the list with your blog:
 * [{ Woosley Xu }](http://woosley.github.io)
 * [{ Superbool }](http://superbool.github.io/blog)
 * [ AltSheets ](https://github.com/altsheets) [ AssetGraphs ](http://altsheets.ddns.net/assetgraphs/v2/products)
+* [{ Mitos Kalandiel}](https://code.mitos-kalandiel.me/)
