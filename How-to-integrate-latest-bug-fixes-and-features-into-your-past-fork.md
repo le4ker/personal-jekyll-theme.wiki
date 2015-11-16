@@ -21,8 +21,8 @@ Open a terminal, navigate to myrepo.github.io directory and execute:
 
 The script will delete all the theme resources in the myrepo.github.io and replace them with personal-jekyll-theme's.
 
-Note that the script doesn't touch the myrepo.github.io/_config.yml, because it contains user's data (his/her site's configuration).
-But there might be additions to the personal-jekyll-theme site config, so make sure to check the diff of the two config files and manually migrate any new changes (newly added variables or removed variables).
+Note that the script doesn't process the myrepo.github.io/_config.yml and the _sass files, because they contain user's data (his/her configuration).
+But there might be additions to these files, so make sure to check the diff of the config files and manually migrate any new changes (newly added variables or removed variables).
 
 A way to see the diff is:
 
