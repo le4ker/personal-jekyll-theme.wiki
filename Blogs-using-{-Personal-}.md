@@ -26,3 +26,4 @@ Append the list with your blog:
 * [{ Superbool }](http://superbool.github.io/blog)
 * [ AssetGraphs ](http://altsheets.ddns.net/assetgraphs/v2/products)
 * [{ Mitos Kalandiel }](https://code.mitos-kalandiel.me/)
+* [{ Personal }](http://onenewlife.github.io/Blog/)
