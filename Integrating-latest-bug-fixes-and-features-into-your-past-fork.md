@@ -19,6 +19,7 @@ Open a terminal, navigate to myrepo.github.io directory and execute:
 ````
 
 The script will delete all the theme resources in the myrepo.github.io and replace them with personal-jekyll-theme's.
+The site configuration, posts, images and sass variables will not be affected by the script.
 
 In case something goes wrong, don't worry, you can always git hard reset to your myrepo.githu.io's head :wink: 
 
