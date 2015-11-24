@@ -2,7 +2,7 @@
 
 As a result you will probably want to integrate the latest releases into your website, without losing your data (page contents, posts, site configurations and images).
 
-Let myrepo.github.io be your old fork of { Personal }, personal-jekyll-theme the most recent [release](https://github.com/PanosSakkos/personal-jekyll-theme/releases) of { Personal } and they are cloned in your local file system like this:
+Let myrepo.github.io be your past fork of { Personal }, personal-jekyll-theme the most recent [release](https://github.com/PanosSakkos/personal-jekyll-theme/releases) of { Personal } and they are cloned in your local file system like this:
 
 ````
 /Users/user/dev/git/
@@ -11,25 +11,14 @@ Let myrepo.github.io be your old fork of { Personal }, personal-jekyll-theme the
 ````
 
 Copy the personal-jekyll-theme/scripts/integrate-personal into myrepo.github.io/scripts.
-If myrepo.github.io/scripts doesn't exist, create it.
 
 Open a terminal, navigate to myrepo.github.io directory and execute:
 
 ````
-./scripts/integrate-personal "../personal-jekyll-theme"
+./scripts/integrate-personal
 ````
 
 The script will delete all the theme resources in the myrepo.github.io and replace them with personal-jekyll-theme's.
-
-Note that the script doesn't process the myrepo.github.io/_config.yml and the _sass files, because they contain user's data (his/her configuration).
-But there might be additions to these files, so make sure to check the diff of the config files and manually migrate any new changes (newly added variables or removed variables).
-
-A way to see the diff is:
-
-````
-cd myrepo.github.io
-diff _config.yml ../personal-jekyll-theme/_config.yml
-````
 
 In case something goes wrong, don't worry, you can always git hard reset to your myrepo.githu.io head 😄
 
@@ -38,3 +27,8 @@ cd myrepo.githu.io
 git reset HEAD --hard
 ````
 
+# Versioning
+
+A major version will break backward compatibility. Which means that you will not be able to integrate the latest { Personal } features by running the integration script. Starting with version 4.0.0, there will e instructions on how to integrate each version manually
+
+A minor version update (i.e. past fork on 4.0.0 and latest version of { Personal } 4.1.2) will be able to be integrated by just running the integration script.
