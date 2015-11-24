@@ -10,7 +10,7 @@ Let myrepo.github.io be your past fork of { Personal }, personal-jekyll-theme th
                    |personal-jekyll-theme
 ````
 
-Copy the personal-jekyll-theme/scripts/integrate-personal into myrepo.github.io/scripts.
+Copy the /personal-jekyll-theme/scripts/integrate-personal into /myrepo.github.io/scripts.
 
 Open a terminal, navigate to myrepo.github.io directory and execute:
 
@@ -20,15 +20,16 @@ Open a terminal, navigate to myrepo.github.io directory and execute:
 
 The script will delete all the theme resources in the myrepo.github.io and replace them with personal-jekyll-theme's.
 
-In case something goes wrong, don't worry, you can always git hard reset to your myrepo.githu.io head 😄
+In case something goes wrong, don't worry, you can always git hard reset to your myrepo.githu.io's head :wink: 
 
 ````
-cd myrepo.githu.io
+cd myrepo.github.io
 git reset HEAD --hard
 ````
 
 # Versioning
 
-A major version will break backward compatibility. Which means that you will not be able to integrate the latest { Personal } features by running the integration script. Starting with version 4.0.0, there will e instructions on how to integrate each version manually
+A major version will break backwards compatibility. 
+Which means that you will not be able to integrate the latest { Personal } features by running the integration script. Starting with version 4.0.0, there will be instructions with each new major release on how to integrate manually.
 
-A minor version update (i.e. past fork on 4.0.0 and latest version of { Personal } 4.1.2) will be able to be integrated by just running the integration script.
+A minor version update (i.e. past fork on 4.0.0 and latest version of { Personal } is 4.1.2) will be able to be integrated by just running the integration script.
