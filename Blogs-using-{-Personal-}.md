@@ -28,3 +28,4 @@ Append the list with your blog:
 * [{ Mitos Kalandiel }](https://code.mitos-kalandiel.me/)
 * [{ Personal }](http://onenewlife.github.io/Blog/)
 * [{ James Alexander }](http://jamesralexander.com/)
+* [{ Kevin Crimi }](http://kevincrimi.com/)
