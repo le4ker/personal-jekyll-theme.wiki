@@ -29,3 +29,4 @@ Append the list with your blog:
 * [{ Personal }](http://onenewlife.github.io/Blog/)
 * [{ James Alexander }](http://jamesralexander.com/)
 * [{ Kevin Crimi }](http://kevincrimi.com/)
+* [{ Alex Bettadapur }] (http://alex.bettadapur.com)
