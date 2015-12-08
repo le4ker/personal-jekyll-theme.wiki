@@ -30,3 +30,4 @@ Append the list with your blog:
 * [{ James Alexander }](http://jamesralexander.com/)
 * [{ Kevin Crimi }](http://kevincrimi.com/)
 * [{ Alex Bettadapur }] (http://alex.bettadapur.com)
+* [{ Babydance }] (http://hibabydance.com/)
