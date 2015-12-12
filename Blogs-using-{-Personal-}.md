@@ -31,3 +31,4 @@ Append the list with your blog:
 * [{ Kevin Crimi }](http://kevincrimi.com/)
 * [{ Alex Bettadapur }] (http://alex.bettadapur.com)
 * [{ Babydance }] (http://hibabydance.com/)
+* [{Tableauing Dangerously}] (https://cmtoomey.github.io)
