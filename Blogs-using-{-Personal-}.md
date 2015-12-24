@@ -2,6 +2,7 @@ Append the list with your blog:
 
 * [{ Personal }](http://panossakkos.github.io/personal-jekyll-theme/)
 * [{ Panos Sakkos }](http://panossakkos.github.io)
+* [{RidersofRohan}](https://rohanchandra30.github.io/)
 * [{ Thoughtspire }](http://defunkt1721.github.io)
 * [{ Mati Bot }](http://www.matibot.com)
 * [{ Fernando de Lucca Siqueira }](http://fernandolkf.github.io/)
@@ -25,7 +26,7 @@ Append the list with your blog:
 * [{ Woosley Xu }](http://woosley.github.io)
 * [{ Superbool }](http://superbool.github.io/blog)
 * [ AssetGraphs ](http://altsheets.ddns.net/assetgraphs/v2/products)
-* [{ Mitos Kalandiel }](https://code.mitos-kalandiel.me/)
+* [{ Mitos Kalandiel }](https://https://rohanchandra30.github.io/code.mitos-kalandiel.me/)
 * [{ Personal }](http://onenewlife.github.io/Blog/)
 * [{ James Alexander }](http://jamesralexander.com/)
 * [{ Kevin Crimi }](http://kevincrimi.com/)
