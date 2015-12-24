@@ -2,7 +2,7 @@ Append the list with your blog:
 
 * [{ Personal }](http://panossakkos.github.io/personal-jekyll-theme/)
 * [{ Panos Sakkos }](http://panossakkos.github.io)
-* [{RidersofRohan}](https://rohanchandra30.github.io/)
+* [{ RidersofRohan }](https://rohanchandra30.github.io/)
 * [{ Thoughtspire }](http://defunkt1721.github.io)
 * [{ Mati Bot }](http://www.matibot.com)
 * [{ Fernando de Lucca Siqueira }](http://fernandolkf.github.io/)
