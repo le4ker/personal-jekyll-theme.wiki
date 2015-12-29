@@ -33,3 +33,4 @@ Append the list with your blog:
 * [{ Babydance }] (http://hibabydance.com/)
 * [{Tableauing Dangerously}] (https://cmtoomey.github.io)
 * [{ RidersofRohan }](https://rohanchandra30.github.io/)
+* [{ Robert David Hernandez }](https://RobertHernandez.io/)
