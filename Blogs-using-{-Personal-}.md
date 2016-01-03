@@ -34,3 +34,4 @@ Append the list with your blog:
 * [{Tableauing Dangerously}] (https://cmtoomey.github.io)
 * [{ RidersofRohan }](https://rohanchandra30.github.io/)
 * [{ Robert David Hernandez }](https://RobertHernandez.io/)
+* [{ Magician Yang }](https://magicianyang.github.io)
