@@ -35,3 +35,4 @@ Append the list with your blog:
 * [{ RidersofRohan }](https://rohanchandra30.github.io/)
 * [{ Robert David Hernandez }](https://RobertHernandez.io/)
 * [{ Magician Yang }](https://magicianyang.github.io)
+* [{ Finbarr Brady }](http://finbarrbrady.com)
