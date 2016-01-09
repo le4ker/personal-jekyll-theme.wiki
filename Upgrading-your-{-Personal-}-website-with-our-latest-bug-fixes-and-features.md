@@ -34,3 +34,9 @@ A major version will break backwards compatibility.
 Which means that you will not be able to integrate the latest { Personal } features by running the integration script. Starting with version 4.0.0, there will be instructions with each new major release on how to integrate manually.
 
 A minor version update (i.e. past fork on 4.0.0 and latest version of { Personal } is 4.1.2) will be able to be integrated by just running the integration script.
+
+## Upgrading from version 4 to 5
+
+If you want to upgrade your { Personal } website from version 4 to 5, after running the integration script, you need also to remove jemoji from the gems in you site config, as shown here:
+
+![https://dl.dropboxusercontent.com/u/8522559/personal-jekyll-theme/bugs/jemoji.png]
