@@ -39,4 +39,4 @@ A minor version update (i.e. past fork on 4.0.0 and latest version of { Personal
 
 If you want to upgrade your { Personal } website from version 4 to 5, after running the integration script, you need also to remove jemoji from the gems in you site config, as shown here:
 
-![https://dl.dropboxusercontent.com/u/8522559/personal-jekyll-theme/bugs/jemoji.png]
+![jemoji](https://dl.dropboxusercontent.com/u/8522559/personal-jekyll-theme/bugs/jemoji.png)
