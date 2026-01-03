@@ -1,6 +1,6 @@
 Welcome to the personal-jekyll-theme wiki!
 
-Check out the tutorial posts [here](http://panossakkos.github.io/personal-jekyll-theme/).
+Check out the tutorial posts [here](https://le4ker.github.io/personal-jekyll-theme/).
 
 Get latest { Personal } bug fixes and features into your { Personal } website from [here](https://github.com/PanosSakkos/personal-jekyll-theme/wiki/Upgrading-your-%7B-Personal-%7D-website-with-our-latest-bug-fixes-and-features).
 
